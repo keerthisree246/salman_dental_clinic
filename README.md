@@ -1,17 +1,19 @@
-# salman_dental_clinic
+# Dr. Salma's Dental Clinic — Benz Circle, Vijayawada
 
-A new Flutter project.
+Responsive Flutter Web landing page for **Dr. Salma's Dental Clinic** at Benz Circle, Vijayawada, led by **Dr. Salma Mohammed (BDS)**.
 
-## Getting Started
+- **Live Site:** https://keerthisree246.github.io/salman_dental_clinic/
+- **Practo Profile:** https://www.practo.com/vijayawada/clinic/dr-salma-s-dental-clinic-benz-circle
 
-This project is a starting point for a Flutter application.
+## Local Development
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Production Web Build
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter build web --release --base-href "/salman_dental_clinic/"
+```
